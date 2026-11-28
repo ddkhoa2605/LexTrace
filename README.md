@@ -4,7 +4,21 @@ LexTrace đọc mã nguồn của một ứng dụng web (schema DB + code gọi
 
 Đối tượng: freelancer, agency và startup nhỏ ở Việt Nam cần tự kiểm tra trước khi bàn giao hoặc phát hành app.
 
+![LexTrace: kết luận cho repo demo](docs/screenshots/3-ket-qua.png)
+
 ---
+
+## Demo
+
+Luồng demo với `repo_c`: một app đặt sân cầu lông lưu toạ độ người dùng và có ô đồng ý bị tích sẵn. Ảnh chụp ở chế độ `rule` (chưa nối API key), nên mọi kết luận đều do rule engine đưa ra.
+
+| | |
+|---|---|
+| **1. Chọn nguồn và khai thông tin doanh nghiệp**<br>![Chọn nguồn](docs/screenshots/1-chon-nguon.png) | **2. Xem trước dữ liệu sẽ gửi cho AI** (bước này chưa gọi model)<br>![Xem trước](docs/screenshots/2-xem-truoc.png) |
+| **3. Kết luận C1/C2/C3** kèm căn cứ, bằng chứng `file:dòng` và mức phạt tham khảo<br>![Kết quả](docs/screenshots/3-ket-qua.png) | **4. Cổng duyệt của người chịu trách nhiệm**<br>![Cổng duyệt](docs/screenshots/4-cong-duyet.png) |
+| **5. Bản nháp hồ sơ đánh giá tác động**<br>![Bản nháp](docs/screenshots/5-ban-nhap.png) | **6. Cây điều kiện của rule engine**<br>![Logic rule engine](docs/screenshots/6-logic-rule-engine.png) |
+
+Ở ví dụ này, chỉ một cột `vi_tri_gan_nhat` đã khiến doanh nghiệp siêu nhỏ có 4.200 người dùng **mất miễn trừ**.
 
 ## Tính năng chính
 
@@ -13,9 +27,9 @@ LexTrace đọc mã nguồn của một ứng dụng web (schema DB + code gọi
 - **AI chỉ làm 2 việc hẹp:** phân loại tên cột (kể cả cột viết tắt như `cccd`, `sdt`, `vi_tri_gan_nhat`) và kiểm chứng đường đi của dữ liệu.
 - **Mọi kết luận pháp lý do rule engine quyết**, mã điều khoản lấy từ bảng luật `data/legal/citations.json`, không để model tự bịa trích dẫn.
 - **Ba nhóm kết luận:**
-  - **C1:** chuyển dữ liệu cá nhân cho bên thứ ba / AI (Luật 91 Đ20)
-  - **C2:** xử lý dữ liệu cá nhân nhạy cảm (vị trí, sức khoẻ, sinh trắc…)
-  - **C3:** doanh nghiệp nhỏ / siêu nhỏ còn được miễn trừ hay đã mất miễn trừ
+  - **C1:** chuyển dữ liệu cá nhân ra nước ngoài, ví dụ gửi cho dịch vụ AI đặt ở nước ngoài (Điều 20 Luật 91)
+  - **C2:** xin và lưu sự đồng ý: có bảng nhật ký đồng ý chưa, ô đồng ý có bị tích sẵn không (Điều 9 Luật 91, Điều 6 NĐ 356)
+  - **C3:** doanh nghiệp nhỏ / siêu nhỏ còn được miễn trừ hay đã mất miễn trừ, ví dụ vì xử lý dữ liệu nhạy cảm như vị trí (Điều 38 Luật 91, Điều 41 NĐ 356)
 - **Bản nháp hồ sơ đánh giá tác động (DPIA)** sau khi người dùng xác nhận kết luận. Luôn có nhãn *BẢN NHÁP*, không có nút "nộp".
 
 ## Kiến trúc

@@ -1,4 +1,4 @@
-# LexTrace — Kiểm tra nghĩa vụ bảo vệ dữ liệu cá nhân ngay từ mã nguồn
+# LexTrace - Kiểm tra nghĩa vụ bảo vệ dữ liệu cá nhân ngay từ mã nguồn
 
 LexTrace đọc mã nguồn của một ứng dụng web (schema DB + code gọi API), tìm ra **dữ liệu cá nhân nào đang đi ra ngoài** (OpenAI, dịch vụ bên thứ ba…), rồi đối chiếu với **Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15**, **Nghị định 356/2025** và **Nghị định 330/2025** để chỉ ra nghĩa vụ pháp lý nào đã phát sinh, kèm căn cứ điều khoản và bằng chứng `file:dòng`.
 
@@ -127,9 +127,9 @@ LexTrace là **công cụ hỗ trợ rà soát**, không phải tư vấn pháp 
 
 ## Nhóm phát triển (MKTT)
 
-| Thành viên | Phần việc chính |
-|---|---|
-| Đoàn Đăng Khoa (trưởng nhóm) | Bảng luật JSON, metric, spec, slide và thuyết trình |
-| Vũ Đình Thắng | Crawl văn bản luật và corpus repo công khai, mô phỏng chi phí, DATA_CARD |
-| Nguyễn Văn Minh | Pipeline trong `codebase/` (quét mã, phân loại cột, rule engine), nối model |
-| Nguyễn Hữu Thịnh | 60 case có nhãn, benchmark, chấm tự động, ablation |
+| Thành viên |
+|---|
+| Đoàn Đăng Khoa (trưởng nhóm) |
+| Vũ Đình Thắng | 
+| Nguyễn Văn Minh | 
+| Nguyễn Hữu Thịnh | 

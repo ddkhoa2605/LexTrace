@@ -4,8 +4,6 @@ LexTrace đọc mã nguồn của một ứng dụng web (schema DB + code gọi
 
 Đối tượng: freelancer, agency và startup nhỏ ở Việt Nam cần tự kiểm tra trước khi bàn giao hoặc phát hành app.
 
-> Dự án được phát triển trong hackathon AI Thực Chiến (nhóm **MKTT**). Repo này là bản rút gọn, chỉ giữ phần cần để chạy demo, AI pipeline và benchmark. Repo gốc của nhóm: [ddkhoa2605/K5-Day15-L3B-MKTT](https://github.com/ddkhoa2605/K5-Day15-L3B-MKTT).
-
 ---
 
 ## Tính năng chính
